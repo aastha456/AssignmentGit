@@ -1,0 +1,1 @@
+Once upon a time, students were learning how to use Git and GitHub.
